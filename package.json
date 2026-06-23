@@ -1,0 +1,21 @@
+{
+  "name": "ally-sync",
+  "version": "1.0.0",
+  "description": "Download Ally Bank monthly statements to a local folder",
+  "keywords": ["ally", "bank", "statements", "playwright", "automation"],
+  "license": "MIT",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2"
+  }
+}

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+
+# Local data — never commit
+downloads/
+.browser-profile/
+.debug/
+
+# Secrets (not used by this project, but block just in case)
+.env
+.env.*
+
+# OS / editor noise
+.DS_Store
+*.log
